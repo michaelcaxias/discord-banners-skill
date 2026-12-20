@@ -1,6 +1,6 @@
 # Guia de estilo
 
-Ponto de partida. Os exemplos da família Clássica estão em `../refs/`; some as suas referências lá.
+Ponto de partida. Há exemplos em `../refs/`; some as suas referências lá.
 
 ## Base comum
 
